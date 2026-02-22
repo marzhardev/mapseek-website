@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mapseek App UI — Mock GIS Workspace</title>
+  <meta name="description" content="A UI mock of the Mapseek GIS workspace: uploads, layers, drawing tools, and measurement." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="navbar">
+        <a class="brand" href="index.html"><img class="logo" src="assets/mapseek-logo.svg" alt="Mapseek" /></a>
+        <nav class="nav">
+          <a data-nav href="features.html">Features</a>
+          <a data-nav href="pricing.html">Pricing</a>
+          <a data-nav href="security.html">Security</a>
+          <a data-nav href="docs.html">Docs</a>
+          <a data-nav href="contact.html">Contact</a>
+        </nav>
+        <div class="actions">
+          <a class="btn" href="pricing.html">Start Free Trial</a>
+          <a class="btn primary" href="contact.html">Request Demo</a>
+        </div>
+        <button class="hamburger" data-burger aria-label="Open menu" aria-expanded="false"><span></span></button>
+      </div>
+      <div class="mobile" data-mobile>
+        <div class="stack">
+          <a data-nav href="features.html">Features</a>
+          <a data-nav href="pricing.html">Pricing</a>
+          <a data-nav href="security.html">Security</a>
+          <a data-nav href="docs.html">Docs</a>
+          <a data-nav href="contact.html">Contact</a>
+        </div>
+        <div class="actions">
+          <a class="btn" href="pricing.html">Start Free Trial</a>
+          <a class="btn primary" href="contact.html">Request Demo</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <div class="container">
+      <div class="breadcrumb" style="margin-top:18px;"><a href="index.html">Home</a> / App UI</div>
+
+      <div style="display:flex; align-items:flex-end; justify-content:space-between; gap:14px; flex-wrap:wrap; margin:10px 0 16px;">
+        <div>
+          <h1 style="margin:0; font-size: 28px;">Mapseek Workspace (UI Mock)</h1>
+          <p class="lead" style="margin-top:8px;">A visual concept of uploads, layers, tools, and map canvas.</p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn" href="features.html">Features</a>
+          <a class="btn primary" href="pricing.html">Upgrade</a>
+        </div>
+      </div>
+
+      <div class="app-grid">
+        <section class="panel" aria-label="Left panel: tools">
+          <div class="ph">
+            <strong>Tools</strong>
+            <span class="chip">Core</span>
+          </div>
+          <div class="pc">
+            <a class="toolbtn" href="#"><span>Upload layer</span><span class="kbd">U</span></a>
+            <a class="toolbtn" href="#"><span>Draw point</span><span class="kbd">1</span></a>
+            <a class="toolbtn" href="#"><span>Draw polyline</span><span class="kbd">2</span></a>
+            <a class="toolbtn" href="#"><span>Draw polygon</span><span class="kbd">3</span></a>
+            <a class="toolbtn" href="#"><span>Measure distance</span><span class="kbd">M</span></a>
+            <a class="toolbtn" href="#"><span>Measure area</span><span class="kbd">A</span></a>
+            <a class="toolbtn" href="#"><span>Export selection</span><span class="kbd">E</span></a>
+            <p class="small" style="margin-top:12px;">
+              In production, connect these actions to your real map engine (MapLibre/Leaflet/Cesium).
+            </p>
+          </div>
+        </section>
+
+        <section class="panel" aria-label="Map canvas">
+          <div class="ph">
+            <strong>Map</strong>
+            <span class="chip">Basemap + Overlays</span>
+          </div>
+          <div class="pc">
+            <div class="mapcanvas" aria-hidden="true">
+              <span class="pin p1"></span>
+              <span class="pin p2"></span>
+              <span class="pin p3"></span>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:12px;">
+              <span class="chip">Basemap: Streets</span>
+              <span class="chip">CRS: EPSG:4326</span>
+              <span class="chip">Cursor: 3.1390, 101.6869</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" aria-label="Right panel: layers">
+          <div class="ph">
+            <strong>Layers</strong>
+            <span class="chip">Workspace</span>
+          </div>
+          <div class="pc">
+            <div class="layer">
+              <div>
+                <strong>Boundary_Parcel.geojson</strong>
+                <div class="small">Vector · 1,248 features</div>
+              </div>
+              <span class="chip">Visible</span>
+            </div>
+            <div class="layer">
+              <div>
+                <strong>NDVI_Mosaic.tif</strong>
+                <div class="small">Raster · 10m</div>
+              </div>
+              <span class="chip">30%</span>
+            </div>
+            <div class="layer">
+              <div>
+                <strong>Inspection_Points.kml</strong>
+                <div class="small">Vector · 84 points</div>
+              </div>
+              <span class="chip">Visible</span>
+            </div>
+
+            <div class="card" style="margin-top:12px; box-shadow:none;">
+              <strong>Selected feature</strong>
+              <p style="margin-top:8px;">
+                <span class="small">id:</span> 10291<br/>
+                <span class="small">owner:</span> sample<br/>
+                <span class="small">area_ha:</span> 12.43
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="copy">
+        <span>© <span id="y"></span> Mapseek.</span>
+        <span><a href="pricing.html">Pricing</a> · <a href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

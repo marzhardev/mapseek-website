@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mapseek Pricing — Free Trial, Pro, and Team Plans</title>
+  <meta name="description" content="Mapseek pricing: start with a free trial for basic GIS tools, then upgrade to Pro or Team for storage, sharing, and governance." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="navbar">
+        <a class="brand" href="index.html" aria-label="Mapseek home">
+          <img class="logo" src="assets/mapseek-logo.svg" alt="Mapseek logo" />
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a data-nav href="features.html">Features</a>
+          <a data-nav href="pricing.html">Pricing</a>
+          <a data-nav href="security.html">Security</a>
+          <a data-nav href="docs.html">Docs</a>
+          <a data-nav href="contact.html">Contact</a>
+        </nav>
+        <div class="actions">
+          <a class="btn ghost" href="app.html">View App UI</a>
+          <a class="btn primary" href="contact.html">Request Demo</a>
+        </div>
+        <button class="hamburger" data-burger aria-label="Open menu" aria-expanded="false"><span></span></button>
+      </div>
+      <div class="mobile" data-mobile>
+        <div class="stack">
+          <a data-nav href="features.html">Features</a>
+          <a data-nav href="pricing.html">Pricing</a>
+          <a data-nav href="security.html">Security</a>
+          <a data-nav href="docs.html">Docs</a>
+          <a data-nav href="contact.html">Contact</a>
+        </div>
+        <div class="actions">
+          <a class="btn" href="app.html">View App UI</a>
+          <a class="btn primary" href="contact.html">Request Demo</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagehead">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Pricing</div>
+        <h1>Pricing that scales with your GIS usage</h1>
+        <p class="lead">Start free with essential tools. Upgrade for storage, advanced sharing, team governance, and enterprise options.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>Choose your plan</h2>
+            <p>Toggle annual billing for better effective monthly rates.</p>
+          </div>
+          <div class="pricing-toggle">
+            <span class="toggle">Monthly</span>
+            <div class="switch" data-price-switch data-on="false" role="switch" aria-label="Toggle annual billing">
+              <i></i>
+            </div>
+            <span class="toggle">Annual <span style="color:var(--ok); margin-left:6px;">Save</span></span>
+          </div>
+        </div>
+
+        <div class="price-grid">
+          <div class="plan">
+            <h3>Trial</h3>
+            <p class="desc">Basic features to test your workflow</p>
+            <div class="price">
+              <div class="num" data-price-monthly="RM0" data-price-annual="RM0">RM0</div>
+              <div class="per" data-price-pill>per month</div>
+            </div>
+            <ul>
+              <li>Upload limited layers</li>
+              <li>Basemap viewing</li>
+              <li>Draw & measure tools</li>
+              <li>Basic exports</li>
+              <li>Email support</li>
+            </ul>
+            <div class="cta">
+              <a class="btn primary" href="contact.html">Start trial</a>
+              <a class="btn" href="features.html">See features</a>
+            </div>
+          </div>
+
+          <div class="plan featured">
+            <span class="tag">Most popular</span>
+            <h3>Pro</h3>
+            <p class="desc">For analysts & small teams</p>
+            <div class="price">
+              <div class="num" data-price-monthly="RM79" data-price-annual="RM59">RM79</div>
+              <div class="per" data-price-pill>per month</div>
+            </div>
+            <ul>
+              <li>More storage & uploads</li>
+              <li>Layer styling & metadata</li>
+              <li>Share links with controls</li>
+              <li>Priority rendering</li>
+              <li>Faster support</li>
+            </ul>
+            <div class="cta">
+              <a class="btn primary" href="contact.html">Upgrade to Pro</a>
+              <a class="btn" href="app.html">View App UI</a>
+            </div>
+          </div>
+
+          <div class="plan">
+            <h3>Team / Enterprise</h3>
+            <p class="desc">Governance & custom deployment</p>
+            <div class="price">
+              <div class="num" data-price-monthly="Custom" data-price-annual="Custom">Custom</div>
+              <div class="per" data-price-pill>per month</div>
+            </div>
+            <ul>
+              <li>Roles & workspaces</li>
+              <li>SSO / SAML (optional)</li>
+              <li>Audit logs</li>
+              <li>Private deployment</li>
+              <li>SLA & onboarding</li>
+            </ul>
+            <div class="cta">
+              <a class="btn primary" href="contact.html">Talk to sales</a>
+              <a class="btn" href="security.html">Security</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px;">
+          <strong>Notes</strong>
+          <p>
+            Prices above are placeholders you can edit. For a real product, clarify: trial duration, storage limits (GB),
+            maximum uploads, supported formats, and team governance features.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="copy">
+        <span>© <span id="y"></span> Mapseek. All rights reserved.</span>
+        <span><a href="security.html">Privacy</a> · <a href="security.html#terms">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

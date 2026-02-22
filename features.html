@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mapseek Features — Upload, Visualize, Draw & Measure</title>
+  <meta name="description" content="Mapseek features: vector & raster upload, basemap visualization, drawing tools, distance/area measurement, sharing, and workspace organization." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="navbar">
+        <a class="brand" href="index.html" aria-label="Mapseek home">
+          <img class="logo" src="assets/mapseek-logo.svg" alt="Mapseek logo" />
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a data-nav href="features.html">Features</a>
+          <a data-nav href="pricing.html">Pricing</a>
+          <a data-nav href="security.html">Security</a>
+          <a data-nav href="docs.html">Docs</a>
+          <a data-nav href="contact.html">Contact</a>
+        </nav>
+        <div class="actions">
+          <a class="btn ghost" href="app.html">View App UI</a>
+          <a class="btn primary" href="pricing.html">Start Free Trial</a>
+        </div>
+        <button class="hamburger" data-burger aria-label="Open menu" aria-expanded="false"><span></span></button>
+      </div>
+      <div class="mobile" data-mobile>
+        <div class="stack">
+          <a data-nav href="features.html">Features</a>
+          <a data-nav href="pricing.html">Pricing</a>
+          <a data-nav href="security.html">Security</a>
+          <a data-nav href="docs.html">Docs</a>
+          <a data-nav href="contact.html">Contact</a>
+        </div>
+        <div class="actions">
+          <a class="btn" href="app.html">View App UI</a>
+          <a class="btn primary" href="pricing.html">Start Free Trial</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagehead">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Features</div>
+        <h1>Core GIS features, built for the web</h1>
+        <p class="lead">Upload vectors and rasters, visualize on basemaps, and use essential tools for lightweight GIS workflows.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>Data handling</h2>
+            <p>Bring your datasets into a browser experience that’s simple for non-GIS users and productive for analysts.</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <strong>Vector upload</strong>
+            <p>GeoJSON, KML, Shapefile (via server-side conversion), styling, and attribute inspection.</p>
+          </div>
+          <div class="card">
+            <strong>Raster upload</strong>
+            <p>GeoTIFF (via server-side tiling), quick-look previews, and opacity controls for overlays.</p>
+          </div>
+          <div class="card">
+            <strong>Basemaps</strong>
+            <p>Toggle basemap styles, labels, and reference layers to match your reporting needs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>Mapping tools</h2>
+            <p>Fast tools for operations: measure, draw, annotate, and export.</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <strong>Drawing</strong>
+            <p>Draw points, polylines, polygons; snap for clean geometry; add labels and notes.</p>
+          </div>
+          <div class="card">
+            <strong>Measure</strong>
+            <p>Distance and area measurement with clear units and reporting-friendly outputs.</p>
+          </div>
+          <div class="card">
+            <strong>Export</strong>
+            <p>Export drawings and selected layers into common formats for downstream workflows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>Collaboration & governance</h2>
+            <p>Upgrade for team workflows with stronger control over sharing and access.</p>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <strong>Workspaces</strong>
+            <p>Create projects, organize layers, and keep deliverables structured by team or client.</p>
+          </div>
+          <div class="card">
+            <strong>Roles & sharing</strong>
+            <p>Link sharing, permission control, and future-ready governance for enterprise rollouts.</p>
+          </div>
+        </div>
+
+        <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn primary" href="pricing.html">See plans</a>
+          <a class="btn" href="contact.html">Talk to sales</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="copy">
+        <span>© <span id="y"></span> Mapseek. All rights reserved.</span>
+        <span><a href="security.html">Security</a> · <a href="docs.html">Docs</a> · <a href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

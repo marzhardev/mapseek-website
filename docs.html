@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mapseek Docs — Formats, Uploads, Tools</title>
+  <meta name="description" content="Documentation template for Mapseek: supported formats, upload flow, drawing tools, measurement, and FAQ." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="navbar">
+        <a class="brand" href="index.html"><img class="logo" src="assets/mapseek-logo.svg" alt="Mapseek" /></a>
+        <nav class="nav">
+          <a data-nav href="features.html">Features</a>
+          <a data-nav href="pricing.html">Pricing</a>
+          <a data-nav href="security.html">Security</a>
+          <a data-nav href="docs.html">Docs</a>
+          <a data-nav href="contact.html">Contact</a>
+        </nav>
+        <div class="actions">
+          <a class="btn ghost" href="app.html">View App UI</a>
+          <a class="btn primary" href="pricing.html">Start Free Trial</a>
+        </div>
+        <button class="hamburger" data-burger aria-label="Open menu" aria-expanded="false"><span></span></button>
+      </div>
+      <div class="mobile" data-mobile>
+        <div class="stack">
+          <a data-nav href="features.html">Features</a>
+          <a data-nav href="pricing.html">Pricing</a>
+          <a data-nav href="security.html">Security</a>
+          <a data-nav href="docs.html">Docs</a>
+          <a data-nav href="contact.html">Contact</a>
+        </div>
+        <div class="actions">
+          <a class="btn" href="app.html">View App UI</a>
+          <a class="btn primary" href="pricing.html">Start Free Trial</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagehead">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Docs</div>
+        <h1>Documentation</h1>
+        <p class="lead">A starter docs layout. Replace examples with your real product behavior and limits.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container docs">
+        <aside class="sidebar" aria-label="Docs navigation">
+          <a href="#quickstart">Quickstart</a>
+          <a href="#formats">Supported formats</a>
+          <a href="#tools">Drawing & measuring</a>
+          <a href="#sharing">Sharing</a>
+          <a href="#faq">FAQ</a>
+        </aside>
+
+        <article class="doc">
+          <section id="quickstart">
+            <h2>Quickstart</h2>
+            <ol>
+              <li>Create a workspace.</li>
+              <li>Upload a vector or raster layer.</li>
+              <li>Style the layer and inspect attributes.</li>
+              <li>Draw / measure / annotate.</li>
+              <li>Export or share a link.</li>
+            </ol>
+            <pre><code>Example: recommended vector upload (GeoJSON)
+- Ensure CRS is EPSG:4326 (WGS84) or clearly defined
+- Simplify geometry for large datasets
+- Keep properties consistent (snake_case keys)</code></pre>
+          </section>
+
+          <section id="formats" style="margin-top:18px;">
+            <h2>Supported formats</h2>
+            <p><strong>Vector</strong>: GeoJSON, KML. Shapefile requires server-side conversion (ZIP with .shp/.dbf/.shx/.prj).</p>
+            <p><strong>Raster</strong>: GeoTIFF requires server-side tiling to be efficient on the web for large files.</p>
+            <p class="small">Tip: for web rendering, tile pyramids (COG/XYZ/WMTS) are recommended for large rasters.</p>
+          </section>
+
+          <section id="tools" style="margin-top:18px;">
+            <h2>Drawing & measuring</h2>
+            <ul>
+              <li>Draw Point / Line / Polygon</li>
+              <li>Measure Distance (m, km)</li>
+              <li>Measure Area (m², ha, km²)</li>
+              <li>Export drawings as GeoJSON</li>
+            </ul>
+          </section>
+
+          <section id="sharing" style="margin-top:18px;">
+            <h2>Sharing</h2>
+            <p>Share maps via links (view-only) or invite collaborators (team plans).</p>
+          </section>
+
+          <section id="faq" style="margin-top:18px;">
+            <h2>FAQ</h2>
+            <p><strong>Q: Can I upload huge rasters?</strong><br/>A: In production, you should tile rasters server-side (e.g., COG + tiles) for fast web display.</p>
+            <p><strong>Q: Do you support attribute filtering?</strong><br/>A: Add filtering & search in the Pro plan to match real-world needs.</p>
+          </section>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="copy">
+        <span>© <span id="y"></span> Mapseek.</span>
+        <span><a href="contact.html">Support</a> · <a href="pricing.html">Pricing</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

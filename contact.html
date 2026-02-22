@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Mapseek — Sales & Support</title>
+  <meta name="description" content="Contact Mapseek for demos, pricing, enterprise deployment, or support." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="navbar">
+        <a class="brand" href="index.html"><img class="logo" src="assets/mapseek-logo.svg" alt="Mapseek" /></a>
+        <nav class="nav">
+          <a data-nav href="features.html">Features</a>
+          <a data-nav href="pricing.html">Pricing</a>
+          <a data-nav href="security.html">Security</a>
+          <a data-nav href="docs.html">Docs</a>
+          <a data-nav href="contact.html">Contact</a>
+        </nav>
+        <div class="actions">
+          <a class="btn ghost" href="app.html">View App UI</a>
+          <a class="btn primary" href="pricing.html">Start Free Trial</a>
+        </div>
+        <button class="hamburger" data-burger aria-label="Open menu" aria-expanded="false"><span></span></button>
+      </div>
+      <div class="mobile" data-mobile>
+        <div class="stack">
+          <a data-nav href="features.html">Features</a>
+          <a data-nav href="pricing.html">Pricing</a>
+          <a data-nav href="security.html">Security</a>
+          <a data-nav href="docs.html">Docs</a>
+          <a data-nav href="contact.html">Contact</a>
+        </div>
+        <div class="actions">
+          <a class="btn" href="app.html">View App UI</a>
+          <a class="btn primary" href="pricing.html">Start Free Trial</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagehead">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+        <h1>Contact sales & support</h1>
+        <p class="lead">Use this form as a template. For production, connect it to your backend or form provider.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <div class="card">
+            <strong>How can we help?</strong>
+            <p style="margin-top:8px;">
+              - Enterprise deployment (private cloud/on-prem)<br/>
+              - Subscription & billing questions<br/>
+              - Feature requests / roadmap discussions<br/>
+              - Support for data upload workflows
+            </p>
+            <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+              <a class="btn primary" href="pricing.html">See pricing</a>
+              <a class="btn" href="docs.html">Read docs</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <form class="form" onsubmit="event.preventDefault(); alert('Form submitted (demo). Connect this to your backend.');">
+              <div class="field">
+                <label for="name">Full name</label>
+                <input id="name" required placeholder="Your name" />
+              </div>
+              <div class="field">
+                <label for="email">Work email</label>
+                <input id="email" type="email" required placeholder="you@company.com" />
+              </div>
+
+              <div class="field">
+                <label for="topic">Topic</label>
+                <select id="topic">
+                  <option>Request demo</option>
+                  <option>Pricing & subscription</option>
+                  <option>Support</option>
+                  <option>Enterprise deployment</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="company">Company</label>
+                <input id="company" placeholder="Company / organization" />
+              </div>
+
+              <div class="field full">
+                <label for="msg">Message</label>
+                <textarea id="msg" placeholder="Tell us what you want to achieve with Mapseek..."></textarea>
+              </div>
+
+              <div class="field full" style="display:flex; align-items:center; justify-content:space-between; gap:10px;">
+                <span class="small">By submitting, you agree to be contacted regarding your request.</span>
+                <button class="btn primary" type="submit">Send message</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="copy">
+        <span>© <span id="y"></span> Mapseek.</span>
+        <span><a href="security.html#privacy">Privacy</a> · <a href="security.html#terms">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
